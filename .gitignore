@@ -1,0 +1,31 @@
+# Neovim
+*.swp
+*.swo
+*~
+
+# Lua
+luac.out
+
+# Testing
+.luacov
+*.out
+
+# Build artifacts
+*.so
+*.dll
+*.dylib
+
+# Dependencies
+node_modules/
+vendor/
+
+# Development
+.DS_Store
+.vscode/
+.idea/
+
+# Documentation build
+doc/tags
+
+# Plugin manager artifacts
+lazy-lock.json
